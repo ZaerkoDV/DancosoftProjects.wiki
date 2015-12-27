@@ -8,9 +8,11 @@ The user interface was developed in the program Balsamiq Mockups 3. Download lin
 To create a routing resources used site draw.io
 
 * Admin routing - 
+
 ![Admin routing](http://2.firepic.org/2/images/2015-12/22/8176rti9ymc7.png)
 (https://drive.google.com/open?id=0B8X-ux0vhiwMODBMVTJPdktFcUU) (Admin routing.pdf)
 
 * User routing -
+
 ![User routing](http://2.firepic.org/2/images/2015-12/22/to79brqc26oa.png)
 (https://drive.google.com/open?id=0B8X-ux0vhiwMTGI5b2lOT1dvV1k) (User routing.pdf)
