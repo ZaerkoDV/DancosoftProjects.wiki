@@ -1,4 +1,4 @@
-### Modules / Subsystems ,Functionality, Decomposition, General Structure
+### Modules / Subsystems, Functionality, Decomposition, General Structure
 
 Web application “Social Community” have modul architecture. Each module is separete part of project. This architecture give for simplifies development and support web application. Also application have mvc architecture(Model-View-Controller). MVC pattern need for simple modification and extension application every component without essential changes in the others. Application may divided into next layers and parts:
 
