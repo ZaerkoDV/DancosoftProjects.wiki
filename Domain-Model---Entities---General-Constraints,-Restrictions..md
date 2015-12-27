@@ -1,0 +1,1 @@
+Domain Model / Entities / General Constraints, Restrictions.
