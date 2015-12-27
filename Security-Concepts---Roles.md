@@ -1,1 +1,12 @@
-Security Concepts / Roles
+Conventionally, project Social Community have users with two roles. Thera are users and administrators.
+
+SignIn
+* It assumed that users get authorization by two methods.First if user enter right login and password. Second if user input email and password. If user enter wrong data user will see error alert. If user forget password user may click help on this page. After click user will see form with user's prompt and empty field for input answer on prompt. At the same time user get letter on email with security information(login, password).
+SignUp
+* Only user(as user right) may signup. Administrator sign up performed by system developers. Operation sign up divided conventionally on three part.  There are base date(first name, last name ,middle name,gender), extended data(birth, email,skype,facebook), security data (login,password,prompt,security answer).
+
+Account action(user)
+* User account interface consist two meny. Left menu include link which get right change user information about yourself. User may change interface language(defaut english). Also left menu contain link to account group. User may create group(public and private) and add new group. Members of group(public and private) may send each other messages and events. If group is public all members of  group can include new member. If group is private add new member can group creator only.  When  user add new member in group  user may set cheakbox on position friend. And after next signin user may see header menu tape photo with friend.Also left menu contain list of forums. User may select furum and then select forum topic (or create new topic). If furum is private user must be adult. User may create dialog with other users on forum topic.User may search group. On right menu  user may search other account and then send message to account. Center of screen always contain information which user select. Header menu contain operation LogOut,return to previous page.
+Account action(administrator)
+* Administrator account interface contain more functional then user interface. Administrator interface consist of three part. There are left menu, right menu, center of page. The center page always contain information which user select on previous step. Left menu contain link for update base profile information(first name, last name, middle name, gender),extended profile information(language,country,city, photo). Left menu contain field for search account, group.
+Administrator may add new event pattern.This pattern will be use users as often use message.Administrator my right create block status(block/unblock) for account and groups.Administrator can read all messages and events. and delete them if necessary
