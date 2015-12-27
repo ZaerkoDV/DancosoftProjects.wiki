@@ -1,6 +1,6 @@
 ### Modules / Subsystems ,Functionality, Decomposition, General Structure
 
-Web application “Social Community” have mvc architecture (Model-View-Controller). MVC pattern need for simple modification and extension application every component without essential changes in the others. Application may divided into next layers and parts:
+Web application “Social Community” have modul architecture. Each module is separete part of project. This architecture give for simplifies development and support web application. Also application have mvc architecture(Model-View-Controller). MVC pattern need for simple modification and extension application every component without essential changes in the others. Application may divided into next layers and parts:
 
 Model (Domain). The model provides knowledge: data and methods of work with these data, responding to requests by changing its state. A domain model implemented as an object model within a layer that uses a lower-level layer for persistence and "publishes" an API to a higher-level layer to gain access to the data an behavior of the model. Model for this application is representing in follow User, UserSecurity, UserRole, SecurityPrompt, UserCorespondence, UserSocialNetworks, UserEmail, UserPhoto, UserAutobiography, UserLocation, Citiy, Country, Languge, Accont, AccontHistory,AccountGroup, AccountGroupHistory, EventPattern, GroupEvent, GroupMember, GroupMessage, SingleMessage,  SingleMessageStatus, AccountForum, Forum, ForumTopic, ForumMessage.
 
