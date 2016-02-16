@@ -1,4 +1,4 @@
-Project Overview / Goals, objectives / Scope / Use cases.
+### Project Overview / Goals, objectives / Scope / Use cases.
 
 The SocialCommunity is web-application which developed for cooperation between users. After registration user get personal account with opportunity shipment messages to his familly members or friends. Also social community may use for dialog with business partners.Only what is necessary for this to find them in the list of account names.
 
