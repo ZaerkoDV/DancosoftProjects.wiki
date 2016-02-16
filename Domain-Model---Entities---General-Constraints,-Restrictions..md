@@ -12,7 +12,7 @@ AccountHistory, one-to-meny with Single Message(for user role), one-to-meny with
 
 * AccountGroup entity describe account group. This class contain information about accont group such as group name, view status, group block status. Class AccontGroup have relations (or forigen key which refer on this class): one-to-one with AccountGroupHistory, meny-to-one with Account, one-to-meny with GroupMember. All communication is one-way.
 
- * AccountForum class use for system functioning. This is technology class.This class contain information about account and correspond forum. Class AccontForum have relations (or forigen key which refer on this class): meny-to-one with Account, meny-to-one with Forum All communication is one-way.
+* AccountForum class use for system functioning. This is technology class.This class contain information about account and correspond forum. Class AccontForum have relations (or forigen key which refer on this class): meny-to-one with Account, meny-to-one with Forum All communication is one-way.
 
 * AccountGroupHistory entity describe user account group. This class contain information about accont group such as date create acount group,date last visit.Class AccontGroupHistory have relations (or forigen key which refer on this class): one-to-one with AccountGroup. All communication is one-way.
 
@@ -53,7 +53,7 @@ one-way.
 
 * UserLocation entity describe special characteristics and behavior of User enity.This class contain information about user location such as language which user use to speak,city and countrty where he live. Class UserLocation have following (forigen key)fields which refer on this class: one-to-one with User. All communication is one-way. User must have only one location.
 
- * UserPhoto entity describe special characteristics and behavior of User enity.This class contain information about user photo such as photo name, photo note. PhotoName is uniqual digit name. Class UserPhoto have relations (or forigen key which refer on this class): one-to-one with User. All communication is one-way.
+* UserPhoto entity describe special characteristics and behavior of User enity.This class contain information about user photo such as photo name, photo note. PhotoName is uniqual digit name. Class UserPhoto have relations (or forigen key which refer on this class): one-to-one with User. All communication is one-way.
 
 * UserRole entity describe special characteristics and behavior of UserSecurity enity.This class contain information about user such as role in system. User mast have one of roles.There is user or admin Class UserRole have relations (or forigen key which refer on this class): one-to-one with UserSecurity, All communication is one-way.
 
