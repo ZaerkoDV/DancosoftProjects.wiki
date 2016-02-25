@@ -12,7 +12,7 @@ Service layer. This layer defines the boundary of the application and a set of p
 Controller. It provides communication between the user and the system: controls user input and uses models and views to implement the necessary response. In application SocialCommunity, define three roles User, Admin. For each role, define separate controller. There are UserController, AdminController. Application have controllers on server side and controller in client side. Application have rich client architecture. This architecture have next advantages:Lower server requirements,Better multimedia performance,Higher server capacity and other. 
 
 ### UML Schema.
-![]([URL=http://www.picshare.ru/view/7138563/][IMG]http://www.picshare.ru/uploads/160225/lIWgxo2CTT.jpg[/IMG][/URL])
+![](http://www.picshare.ru/view/7138563/)
 
 This uml schema for application constructed using Object Aid Uml Diagram.
 [See last actual uml schema](https://drive.google.com/open?id=0B8X-ux0vhiwMSTR6REFHWU4wRnM)
