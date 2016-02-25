@@ -15,7 +15,7 @@ Controller. It provides communication between the user and the system: controls 
 ![](http://www.picshare.ru/view/7138563/)
 
 This uml schema for application constructed using Object Aid Uml Diagram.
-[See last actual uml schema](https://drive.google.com/open?id=0B8X-ux0vhiwMSTR6REFHWU4wRnM)
+[See last actual uml schema](https://drive.google.com/open?id=0B8X-ux0vhiwMNEdkNHJIZXZGWkk)
 
 Old uml schema for application Social Community constructed using www.draw.io web resources.
 [See detail of old uml schema...](https://www.draw.io/?state=%7B%22ids%22:%5B%220B8X-ux0vhiwMQ2pXMGs5U011TG8%22%5D,%22action%22:%22open%22,%22userId%22:%22107016188724256941642%22%7D#G0B8X-ux0vhiwMQ2pXMGs5U011TG8)
